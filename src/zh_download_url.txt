@@ -1,0 +1,5 @@
+# 填你自己托管的汉化版 zip 直链（一行）。填好后运行 python src/build_repo.py，
+# 三个 DownloadLink* 都会指向它，插件安装器里装到的就是中文界面版。
+# 例（GitHub Releases 资产）：
+# https://github.com/<你的用户名>/<仓库名>/releases/download/zh-0.1.1885/SlappyGrabby_zh_0.1.1885.zip
+# 留空 = 沿用作者官方链接（装到的是原版，英文界面）。
