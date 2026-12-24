@@ -5,7 +5,7 @@
 这个仓库同时做两件事：
 
 1. **仓库清单汉化**：`repo.json` 里的标语、介绍、标签是中文；版本号、`InternalName`、API 等级随上游自动同步。
-2. **插件本体汉化**：Release 里是由公开源码重新编译的汉化版 zip，装进游戏后插件界面就是中文。当前汉化版基于上游 **0.1.1885**（Release `zh-0.1.1885.3`，全界面汉化）。
+2. **插件本体汉化**：Release 里是由公开源码重新编译的汉化版 zip，装进游戏后插件界面就是中文。当前汉化版基于上游 **0.1.1885**（Release `zh-0.1.1885.4`，全界面汉化）。
 
 ## 在游戏里安装
 
@@ -18,15 +18,15 @@
    （国内 raw 打不开时可用镜像 `https://cdn.jsdelivr.net/gh/MoonSueAoi/slappygrabby-zh@main/repo.json`，或 Pages 地址 `https://moonsueaoi.github.io/slappygrabby-zh/repo.json`）
 
 2. 点 `+` 添加并保存，打开 `/xlplugins`，搜索 **Slappy & Grabby** 安装。
-   装到的就是汉化版（`releases/download/zh-0.1.1885.3/SlappyGrabby_zh_0.1.1885.zip`），不是官方英文原版。
+   装到的就是汉化版（`releases/download/zh-0.1.1885.4/SlappyGrabby_zh_0.1.1885.zip`），不是官方英文原版。
 
 3. 插件设置命令：`/slappy`。
 
 > 已经装过旧版或官方原版的：添加/保留本仓库，在 `/xlplugins` 里更新一次即可切到最新的全量汉化版。
 
-## 汉化范围（当前版本 v0.1.1885 / Release zh-0.1.1885.3）
+## 汉化范围（当前版本 v0.1.1885 / Release zh-0.1.1885.4）
 
-编译后 DLL 内含 **2603 条中文字符串**（整句/提示 2000+ 条 + 单词标签 540 余条 + 插值字符串里的标签片段 140 余段）：
+编译后 DLL 内含 **2615 条中文字符串**（整句/提示 2000+ 条 + 单词标签 540 余条 + 插值字符串里的标签片段 140 余段）：
 
 | 已汉化 | 内容 |
 | --- | --- |
@@ -57,7 +57,7 @@
 | `index.html` | 落地页（GitHub Pages）：自动显示当前仓库地址、复制按钮、安装步骤 |
 | `src/zh_overlay.json` | 清单的中文文案：标语 / 介绍 / 标签 / 名称 |
 | `src/build_repo.py` | 拉上游 `repo.json` → 套中文文案 → 写 `repo.json`，并校验版本号、内部名、API 等级没被动过 |
-| `src/zh_download_url.txt` | 汉化版 zip 直链（当前指向 Release `zh-0.1.1885.3`） |
+| `src/zh_download_url.txt` | 汉化版 zip 直链（当前指向 Release `zh-0.1.1885.4`） |
 | `src/upstream_repo.json` | 上游 `repo.json` 最近一次缓存 |
 | `.github/workflows/sync.yml` | 每日同步上游清单 |
 
