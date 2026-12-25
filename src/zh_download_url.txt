@@ -1,3 +1,3 @@
-﻿# 汉化版 zip 直链（当前 Release: zh-0.1.1885.8；回退演员名 Slappy Actor 等为英文）
-https://github.com/MoonSueAoi/slappygrabby-zh/releases/download/zh-0.1.1885.8/SlappyGrabby_zh_0.1.1885.zip
+﻿# 汉化版 zip 直链（当前 Release: zh-0.1.1885.9）
+https://github.com/MoonSueAoi/slappygrabby-zh/releases/download/zh-0.1.1885.9/SlappyGrabby_zh_0.1.1885.zip
 
