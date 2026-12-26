@@ -26,11 +26,11 @@
     "RepoUrl": "https://github.com/CandyAppleUwU/SlappyGrabby",
     "TestingAssemblyVersion": "0.1.1933",
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/MoonSueAoi/slappygrabby-zh/releases/download/zh-0.1.1885.11/SlappyGrabby_zh_0.1.1885.zip",
-    "DownloadLinkTesting": "https://github.com/MoonSueAoi/slappygrabby-zh/releases/download/zh-0.1.1885.11/SlappyGrabby_zh_0.1.1885.zip",
-    "DownloadLinkUpdate": "https://github.com/MoonSueAoi/slappygrabby-zh/releases/download/zh-0.1.1885.11/SlappyGrabby_zh_0.1.1885.zip",
+    "DownloadLinkInstall": "https://github.com/MoonSueAoi/slappygrabby-zh/releases/download/zh-0.1.1933/SlappyGrabby_zh_0.1.1933.zip",
+    "DownloadLinkTesting": "https://github.com/MoonSueAoi/slappygrabby-zh/releases/download/zh-0.1.1933/SlappyGrabby_zh_0.1.1933.zip",
+    "DownloadLinkUpdate": "https://github.com/MoonSueAoi/slappygrabby-zh/releases/download/zh-0.1.1933/SlappyGrabby_zh_0.1.1933.zip",
     "LastUpdate": 1798247720,
-    "DownloadCount": 150716,
+    "DownloadCount": 153438,
     "TestingDalamudApiLevel": 15
   }
 ]
